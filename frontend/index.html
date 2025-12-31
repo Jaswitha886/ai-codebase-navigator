@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI Codebase Navigator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>AI Codebase Navigator</h1>
+    <p class="subtitle">Index a codebase and ask questions about it</p>
+
+    <!-- INGEST SECTION -->
+    <div class="card">
+      <h3>Index Repository</h3>
+      <div class="input-group">
+        <input
+          id="repoPath"
+          type="text"
+          placeholder="e.g. C:/Users/username/Documents/project"
+        />
+        <button onclick="ingest()">Index</button>
+      </div>
+      <div id="ingestStatus" class="status"></div>
+    </div>
+
+    <!-- QUERY SECTION -->
+    <div class="card">
+      <h3>Ask a Question</h3>
+      <div class="input-group">
+        <input
+          id="question"
+          type="text"
+          placeholder="e.g. Explain the backend flow"
+        />
+
+        <select id="mode">
+          <option value="mentor">Mentor</option>
+          <option value="beginner">Beginner</option>
+          <option value="interview">Interview</option>
+          <option value="readme">README</option>
+        </select>
+
+        <button onclick="ask()">Ask</button>
+      </div>
+
+      <div id="queryStatus" class="status"></div>
+      <pre id="output" class="output"></pre>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+Explain the following codebase in very simple terms.
+Avoid jargon.
+Explain what each major file does.

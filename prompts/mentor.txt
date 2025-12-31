@@ -1,0 +1,9 @@
+Explain the architecture and flow of this project accurately.
+
+Important constraints:
+- Do NOT assume files are parsed at query time
+- Do NOT assume direct file reads during explanation
+- Clearly separate ingestion phase and explanation phase
+- Explain that retrieval happens via vector search (RAG)
+
+Focus only on how THIS system works.

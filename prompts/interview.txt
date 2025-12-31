@@ -1,0 +1,2 @@
+Explain this project as if answering in a technical interview.
+Highlight design choices and trade-offs.
